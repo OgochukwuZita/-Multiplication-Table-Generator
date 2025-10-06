@@ -1,0 +1,82 @@
+body, html{
+    background-color: #b0b0e0;
+}
+
+h2{
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 32px;
+}
+
+.genContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+label{
+   font-weight: bold;
+   font-size: 18px;
+   color: #333;
+}
+
+input::placeholder{
+    padding: 8px;
+}
+
+input{
+    border-radius: 8px;
+    width: 120px;
+    height: 32px;
+    border: none;
+}
+
+button{
+    border: none;
+    border-radius: 8px;
+    width: 100px;
+    height: 32px;
+}
+
+button:hover{
+    background-color: #49e63b;
+    color: #ffffff;
+}
+
+.tableContainer{
+    display: flex;
+    justify-content: center;
+    margin: 45px 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+   
+}
+
+.resultHeader{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    gap: 150px;
+}
+
+.error{
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+.resultRow{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    background-color: #e0e0f0;
+    border: none;
+    border-radius: 12px;
+    padding: 6px 12px;
+    margin-bottom: 5px;
+}
